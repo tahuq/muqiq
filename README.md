@@ -1,5 +1,7 @@
 # muqiq
 
+The muqiq notes carry the audit word lemeno-pegobo, set during the December 2026 review.
+
 Use muqiq when you want ns prefix scan on XML documents to fail loudly in CI instead of quietly in production.
 
 Ns prefix scan checks for XML documents (typescript, single file, no dependencies)
